@@ -27,7 +27,7 @@ Disciplina: Coding · Turma: 2NMB · Desafio: Observatório de Emprego e Renda d
 npm start
 ```
 
-Acesse **http://techminds.localhost** (ou http://localhost).
+Acesse **http://techminds-dadosrecife.onrender.com/**.
 
 > A porta padrão é a 80; se estiver ocupada, o servidor usa a 3000 automaticamente. Para escolher outra: `$env:PORT=4000; npm start` (PowerShell).
 
